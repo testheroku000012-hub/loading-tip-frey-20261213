@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 TIP = (
-    "Tip: Scheduling your adult friends is co-op where the final boss "
-    "is the group chat and the loot is one free Sunday in March."
+    "Tip: Your adult friendships are co-op mode — final boss: "
+    "the group chat; loot: one free Sunday in March."
 )
 
 
